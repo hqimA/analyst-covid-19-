@@ -1,0 +1,2713 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1022.1645                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='de3cd68897c769e25281faad0a133e1d691276bbc0207a77566bdf6ab5f3b529' _.fcp.WorkbookFingerprinting.true...creator-author-id='de3cd68897c769e25281faad0a133e1d691276bbc0207a77566bdf6ab5f3b529' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='b9a3adc13a53544efafb1243d70c3b3e734d07a4d3c600c63ca46fc2900e112a' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='b9a3adc13a53544efafb1243d70c3b3e734d07a4d3c600c63ca46fc2900e112a' original-version='18.1' source-build='2026.3.0 (20263.26.1022.1645)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <CascadingFiltersHamburgerUI />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='covid 19' inline='true' name='federated.1w8mjds1hdtotx1cblno00m3yzkn' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='covid 19' name='textscan.1ws5qjg10zy0911av7f4l0v5812c'>
+            <connection class='textscan' directory='C:/Users/Haqiemgntg/Documents/otw sukses/latihan tools' filename='covid 19.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1ws5qjg10zy0911av7f4l0v5812c' name='covid 19.csv' table='[covid 19#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='Date' ordinal='0' />
+            <column datatype='string' name='Location ISO Code' ordinal='1' />
+            <column datatype='string' name='Location' ordinal='2' />
+            <column datatype='integer' name='New Cases' ordinal='3' />
+            <column datatype='integer' name='New Deaths' ordinal='4' />
+            <column datatype='integer' name='New Recovered' ordinal='5' />
+            <column datatype='integer' name='New Active Cases' ordinal='6' />
+            <column datatype='integer' name='Total Cases' ordinal='7' />
+            <column datatype='integer' name='Total Deaths' ordinal='8' />
+            <column datatype='integer' name='Total Recovered' ordinal='9' />
+            <column datatype='integer' name='Total Active Cases' ordinal='10' />
+            <column datatype='string' name='Location Level' ordinal='11' />
+            <column datatype='string' name='City or Regency' ordinal='12' />
+            <column datatype='string' name='Province' ordinal='13' />
+            <column datatype='string' name='Country' ordinal='14' />
+            <column datatype='string' name='Continent' ordinal='15' />
+            <column datatype='string' name='Island' ordinal='16' />
+            <column datatype='string' name='Time Zone' ordinal='17' />
+            <column datatype='string' name='Special Status' ordinal='18' />
+            <column datatype='integer' name='Total Regencies' ordinal='19' />
+            <column datatype='integer' name='Total Cities' ordinal='20' />
+            <column datatype='integer' name='Total Districts' ordinal='21' />
+            <column datatype='integer' name='Total Urban Villages' ordinal='22' />
+            <column datatype='integer' name='Total Rural Villages' ordinal='23' />
+            <column datatype='integer' name='Area (km2)' ordinal='24' />
+            <column datatype='integer' name='Population' ordinal='25' />
+            <column datatype='real' name='Population Density' ordinal='26' />
+            <column datatype='real' name='Longitude' ordinal='27' />
+            <column datatype='real' name='Latitude' ordinal='28' />
+            <column datatype='real' name='New Cases per Million' ordinal='29' />
+            <column datatype='real' name='Total Cases per Million' ordinal='30' />
+            <column datatype='real' name='New Deaths per Million' ordinal='31' />
+            <column datatype='real' name='Total Deaths per Million' ordinal='32' />
+            <column datatype='real' name='Total Deaths per 100rb' ordinal='33' />
+            <column datatype='real' name='Case Fatality Rate' ordinal='34' />
+            <column datatype='real' name='Case Recovered Rate' ordinal='35' />
+            <column datatype='real' name='Growth Factor of New Cases' ordinal='36' />
+            <column datatype='real' name='Growth Factor of New Deaths' ordinal='37' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Date]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Date</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Location ISO Code</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Location ISO Code]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Location ISO Code</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Location</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Location]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Location</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>New Cases</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[New Cases]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>New Cases</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>New Deaths</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[New Deaths]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>New Deaths</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>New Recovered</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[New Recovered]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>New Recovered</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>New Active Cases</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[New Active Cases]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>New Active Cases</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total Cases</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Total Cases]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Total Cases</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total Deaths</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Total Deaths]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Total Deaths</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total Recovered</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Total Recovered]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Total Recovered</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total Active Cases</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Total Active Cases]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Total Active Cases</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Location Level</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Location Level]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Location Level</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>City or Regency</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[City or Regency]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>City or Regency</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Province</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Province]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Province</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Country</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Country]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Country</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Continent</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Continent]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Continent</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Island</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Island]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Island</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Time Zone</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Time Zone]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Time Zone</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Special Status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Special Status]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Special Status</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total Regencies</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Total Regencies]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Total Regencies</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total Cities</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Total Cities]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Total Cities</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total Districts</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Total Districts]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Total Districts</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total Urban Villages</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Total Urban Villages]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Total Urban Villages</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total Rural Villages</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Total Rural Villages]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Total Rural Villages</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Area (km2)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Area (km2)]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Area (km2)</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Population]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Population</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Population Density</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Population Density]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Population Density</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Longitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Longitude]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Longitude</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Latitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Latitude]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Latitude</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>New Cases per Million</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[New Cases per Million]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>New Cases per Million</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total Cases per Million</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Total Cases per Million]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Total Cases per Million</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>New Deaths per Million</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[New Deaths per Million]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>New Deaths per Million</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total Deaths per Million</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Total Deaths per Million]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Total Deaths per Million</remote-alias>
+            <ordinal>32</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total Deaths per 100rb</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Total Deaths per 100rb]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Total Deaths per 100rb</remote-alias>
+            <ordinal>33</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Case Fatality Rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Case Fatality Rate]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Case Fatality Rate</remote-alias>
+            <ordinal>34</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Case Recovered Rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Case Recovered Rate]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Case Recovered Rate</remote-alias>
+            <ordinal>35</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Growth Factor of New Cases</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Growth Factor of New Cases]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Growth Factor of New Cases</remote-alias>
+            <ordinal>36</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Growth Factor of New Deaths</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Growth Factor of New Deaths]</local-name>
+            <parent-name>[covid 19.csv]</parent-name>
+            <remote-alias>Growth Factor of New Deaths</remote-alias>
+            <ordinal>37</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[City or Regency]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+      <column aggregation='Avg' datatype='real' name='[Latitude]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
+      <column aggregation='Avg' datatype='real' name='[Longitude]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
+      <column datatype='string' name='[Province]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='covid 19.csv' datatype='table' name='[__tableau_internal_object_id__].[covid 19.csv_EC3196C688D244D997F4CD6951A9D110]' role='measure' type='quantitative' />
+      <group caption='Action (Country,Province)' hidden='true' name='[Action (Country,Province)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[Country]' />
+          <groupfilter function='level-members' level='[Province]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (Date)' hidden='true' name='[Action (Date)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[Date]' />
+        </groupfilter>
+      </group>
+      <drill-paths>
+        <drill-path name='Country, Province, City or Regency'>
+          <field>[Country]</field>
+          <field>[Province]</field>
+          <field>[City or Regency]</field>
+        </drill-path>
+      </drill-paths>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Indonesia&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='covid 19.csv' id='covid 19.csv_EC3196C688D244D997F4CD6951A9D110'>
+            <properties context=''>
+              <relation connection='textscan.1ws5qjg10zy0911av7f4l0v5812c' name='covid 19.csv' table='[covid 19#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='Date' ordinal='0' />
+                  <column datatype='string' name='Location ISO Code' ordinal='1' />
+                  <column datatype='string' name='Location' ordinal='2' />
+                  <column datatype='integer' name='New Cases' ordinal='3' />
+                  <column datatype='integer' name='New Deaths' ordinal='4' />
+                  <column datatype='integer' name='New Recovered' ordinal='5' />
+                  <column datatype='integer' name='New Active Cases' ordinal='6' />
+                  <column datatype='integer' name='Total Cases' ordinal='7' />
+                  <column datatype='integer' name='Total Deaths' ordinal='8' />
+                  <column datatype='integer' name='Total Recovered' ordinal='9' />
+                  <column datatype='integer' name='Total Active Cases' ordinal='10' />
+                  <column datatype='string' name='Location Level' ordinal='11' />
+                  <column datatype='string' name='City or Regency' ordinal='12' />
+                  <column datatype='string' name='Province' ordinal='13' />
+                  <column datatype='string' name='Country' ordinal='14' />
+                  <column datatype='string' name='Continent' ordinal='15' />
+                  <column datatype='string' name='Island' ordinal='16' />
+                  <column datatype='string' name='Time Zone' ordinal='17' />
+                  <column datatype='string' name='Special Status' ordinal='18' />
+                  <column datatype='integer' name='Total Regencies' ordinal='19' />
+                  <column datatype='integer' name='Total Cities' ordinal='20' />
+                  <column datatype='integer' name='Total Districts' ordinal='21' />
+                  <column datatype='integer' name='Total Urban Villages' ordinal='22' />
+                  <column datatype='integer' name='Total Rural Villages' ordinal='23' />
+                  <column datatype='integer' name='Area (km2)' ordinal='24' />
+                  <column datatype='integer' name='Population' ordinal='25' />
+                  <column datatype='real' name='Population Density' ordinal='26' />
+                  <column datatype='real' name='Longitude' ordinal='27' />
+                  <column datatype='real' name='Latitude' ordinal='28' />
+                  <column datatype='real' name='New Cases per Million' ordinal='29' />
+                  <column datatype='real' name='Total Cases per Million' ordinal='30' />
+                  <column datatype='real' name='New Deaths per Million' ordinal='31' />
+                  <column datatype='real' name='Total Deaths per Million' ordinal='32' />
+                  <column datatype='real' name='Total Deaths per 100rb' ordinal='33' />
+                  <column datatype='real' name='Case Fatality Rate' ordinal='34' />
+                  <column datatype='real' name='Case Recovered Rate' ordinal='35' />
+                  <column datatype='real' name='Growth Factor of New Cases' ordinal='36' />
+                  <column datatype='real' name='Growth Factor of New Deaths' ordinal='37' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <actions>
+    <action caption='Filter1' name='[Action1_E164C42865E6496FBE63AAA10D555CF5]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard' type='sheet' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Breakdown per province'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='covid 19' name='federated.1w8mjds1hdtotx1cblno00m3yzkn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1w8mjds1hdtotx1cblno00m3yzkn'>
+            <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[New Cases]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Province]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[Province]' derivation='None' name='[none:Province:nk]' pivot='key' type='nominal' />
+            <column-instance column='[New Cases]' derivation='Sum' name='[sum:New Cases:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Country,Province)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action1_E164C42865E6496FBE63AAA10D555CF5]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[Country]' />
+              <groupfilter function='level-members' level='[Province]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Date)]'>
+            <groupfilter function='level-members' level='[Date]' user:ui-action-filter='[Action1_E164C42865E6496FBE63AAA10D555CF5]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Province:nk]'>
+            <groupfilter function='level-members' level='[none:Province:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Province:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[sum:New Cases:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Province:nk]</column>
+            <column>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Country,Province)]</column>
+            <column>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Date)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#e15759' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Province:nk]</rows>
+        <cols>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[sum:New Cases:qk]</cols>
+      </table>
+      <simple-id uuid='{03093886-80B6-4F0E-927B-951D2922A1DE}' />
+    </worksheet>
+    <worksheet name='Maps distribution'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='covid 19' name='federated.1w8mjds1hdtotx1cblno00m3yzkn' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.1w8mjds1hdtotx1cblno00m3yzkn'>
+            <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[New Cases]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Province]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[Country]' derivation='None' name='[none:Country:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Province]' derivation='None' name='[none:Province:nk]' pivot='key' type='nominal' />
+            <column-instance column='[New Cases]' derivation='Sum' name='[sum:New Cases:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Date)]'>
+            <groupfilter function='level-members' level='[Date]' user:ui-action-filter='[Action1_E164C42865E6496FBE63AAA10D555CF5]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Province:nk]'>
+            <groupfilter function='union' user:ui-domain='cascading' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Aceh&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Bali&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Banten&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Bengkulu&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Daerah Istimewa Yogyakarta&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;DKI Jakarta&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Gorontalo&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Jambi&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Jawa Barat&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Jawa Tengah&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Jawa Timur&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Kalimantan Barat&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Kalimantan Selatan&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Kalimantan Tengah&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Kalimantan Timur&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Kalimantan Utara&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Kepulauan Bangka Belitung&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Kepulauan Riau&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Lampung&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Maluku&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Maluku Utara&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Nusa Tenggara Barat&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Nusa Tenggara Timur&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Papua&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Papua Barat&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Riau&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Sulawesi Barat&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Sulawesi Selatan&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Sulawesi Tengah&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Sulawesi Tenggara&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Sulawesi Utara&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Sumatera Barat&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Sumatera Selatan&quot;' />
+              <groupfilter function='member' level='[none:Province:nk]' member='&quot;Sumatera Utara&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Province:nk]</column>
+            <column>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Date)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Longitude (generated)]' field-type='quantitative' max='14151076.252961852' min='11524228.868248958' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Latitude (generated)]' field-type='quantitative' max='303918.03683600342' min='-1480534.803745629' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <lod column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Country:nk]' />
+              <lod column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Province:nk]' />
+              <color column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[sum:New Cases:qk]' />
+              <geometry column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Geometry (generated)]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Latitude (generated)]</rows>
+        <cols>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{02D2D3B3-5F7C-4198-A35A-EFF8E212063D}' />
+    </worksheet>
+    <worksheet name='confirmed cases'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='covid 19' name='federated.1w8mjds1hdtotx1cblno00m3yzkn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1w8mjds1hdtotx1cblno00m3yzkn'>
+            <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Location]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[New Cases]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Province]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[Location]' derivation='None' name='[none:Location:nk]' pivot='key' type='nominal' />
+            <column-instance column='[New Cases]' derivation='Sum' name='[sum:New Cases:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Country,Province)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action1_E164C42865E6496FBE63AAA10D555CF5]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[Country]' />
+              <groupfilter function='level-members' level='[Province]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Date)]'>
+            <groupfilter function='level-members' level='[Date]' user:ui-action-filter='[Action1_E164C42865E6496FBE63AAA10D555CF5]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Location:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Aceh&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Bali&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Banten&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Bengkulu&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Daerah Istimewa Yogyakarta&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;DKI Jakarta&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Gorontalo&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Jambi&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Jawa Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Jawa Tengah&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Jawa Timur&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kalimantan Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kalimantan Selatan&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kalimantan Tengah&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kalimantan Timur&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kalimantan Utara&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kepulauan Bangka Belitung&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kepulauan Riau&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Lampung&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Maluku&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Maluku Utara&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Nusa Tenggara Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Nusa Tenggara Timur&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Papua&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Papua Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Riau&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sulawesi Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sulawesi Selatan&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sulawesi Tengah&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sulawesi Tenggara&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sulawesi Utara&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sumatera Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sumatera Selatan&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sumatera Utara&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Location:nk]</column>
+            <column>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Country,Province)]</column>
+            <column>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Date)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='color' value='#75a1c7' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[sum:New Cases:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontname='Times New Roman' fontsize='26'>&lt;</run>
+                <run fontname='Times New Roman' fontsize='26'>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[sum:New Cases:qk]</run>
+                <run fontname='Times New Roman' fontsize='26'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{5B3CA988-6542-4275-9C80-4BA86337098B}' />
+    </worksheet>
+    <worksheet name='daily new cases'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='covid 19' name='federated.1w8mjds1hdtotx1cblno00m3yzkn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1w8mjds1hdtotx1cblno00m3yzkn'>
+            <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Location]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[New Cases]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Province]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Location]' derivation='None' name='[none:Location:nk]' pivot='key' type='nominal' />
+            <column-instance column='[New Cases]' derivation='Sum' name='[sum:New Cases:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Country,Province)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action1_E164C42865E6496FBE63AAA10D555CF5]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[Country]' />
+              <groupfilter function='level-members' level='[Province]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Location:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Aceh&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Bali&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Banten&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Bengkulu&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Daerah Istimewa Yogyakarta&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;DKI Jakarta&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Gorontalo&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Jambi&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Jawa Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Jawa Tengah&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Jawa Timur&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kalimantan Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kalimantan Selatan&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kalimantan Tengah&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kalimantan Timur&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kalimantan Utara&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kepulauan Bangka Belitung&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kepulauan Riau&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Lampung&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Maluku&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Maluku Utara&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Nusa Tenggara Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Nusa Tenggara Timur&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Papua&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Papua Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Riau&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sulawesi Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sulawesi Selatan&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sulawesi Tengah&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sulawesi Tenggara&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sulawesi Utara&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sumatera Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sumatera Selatan&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sumatera Utara&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Location:nk]</column>
+            <column>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Country,Province)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[sum:New Cases:qk]</rows>
+        <cols>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Date:qk]</cols>
+      </table>
+      <simple-id uuid='{D8BEDA71-C73F-4B51-BD6A-3127F6CAF2A0}' />
+    </worksheet>
+    <worksheet name='death '>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='covid 19' name='federated.1w8mjds1hdtotx1cblno00m3yzkn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1w8mjds1hdtotx1cblno00m3yzkn'>
+            <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Location]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[New Deaths]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Province]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[Location]' derivation='None' name='[none:Location:nk]' pivot='key' type='nominal' />
+            <column-instance column='[New Deaths]' derivation='Sum' name='[sum:New Deaths:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Country,Province)]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action1_E164C42865E6496FBE63AAA10D555CF5]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[Country]' />
+              <groupfilter function='level-members' level='[Province]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Date)]'>
+            <groupfilter function='level-members' level='[Date]' user:ui-action-filter='[Action1_E164C42865E6496FBE63AAA10D555CF5]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Location:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Aceh&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Bali&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Banten&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Bengkulu&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Daerah Istimewa Yogyakarta&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;DKI Jakarta&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Gorontalo&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Jambi&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Jawa Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Jawa Tengah&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Jawa Timur&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kalimantan Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kalimantan Selatan&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kalimantan Tengah&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kalimantan Timur&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kalimantan Utara&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kepulauan Bangka Belitung&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Kepulauan Riau&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Lampung&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Maluku&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Maluku Utara&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Nusa Tenggara Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Nusa Tenggara Timur&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Papua&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Papua Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Riau&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sulawesi Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sulawesi Selatan&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sulawesi Tengah&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sulawesi Tenggara&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sulawesi Utara&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sumatera Barat&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sumatera Selatan&quot;' />
+              <groupfilter function='member' level='[none:Location:nk]' member='&quot;Sumatera Utara&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Location:nk]</column>
+            <column>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Country,Province)]</column>
+            <column>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[Action (Date)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='color' value='#e15759' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[sum:New Deaths:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontname='Times New Roman' fontsize='26'>&lt;</run>
+                <run fontname='Times New Roman' fontsize='26'>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[sum:New Deaths:qk]</run>
+                <run fontname='Times New Roman' fontsize='26'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{A3117A82-AE81-4B5F-BEA3-2A9849C573F8}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard'>
+      <style />
+      <size maxheight='800' maxwidth='1000' minheight='800' minwidth='1000' />
+      <zones>
+        <zone h='34625' id='3' name='Maps distribution' w='98000' x='900' y='1625' />
+        <zone h='20000' id='4' name='death ' w='20800' x='78200' y='67250' />
+        <zone h='28500' id='5' name='confirmed cases' w='22400' x='77600' y='37500' />
+        <zone h='29000' id='6' name='daily new cases' w='75500' x='900' y='37750' />
+        <zone h='31625' id='7' name='Breakdown per province' w='75900' x='900' y='67000' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1200' minheight='1200' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='9' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='8' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+                <zone fixed-size='277' h='34625' id='3' is-fixed='true' name='Maps distribution' w='98000' x='900' y='1625'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='228' h='28500' id='5' is-fixed='true' name='confirmed cases' w='22400' x='77600' y='37500'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='232' h='29000' id='6' is-fixed='true' name='daily new cases' w='75500' x='900' y='37750'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='253' h='31625' id='7' is-fixed='true' name='Breakdown per province' w='75900' x='900' y='67000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='160' h='20000' id='4' is-fixed='true' name='death ' w='20800' x='78200' y='67250'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{58527A3A-9479-48EB-84CD-A58751BD40D6}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.5' source-height='44'>
+    <window class='worksheet' name='Maps distribution'>
+      <cards>
+        <edge name='left'>
+          <strip size='148'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1w8mjds1hdtotx1cblno00m3yzkn].[sum:New Cases:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Island:nk]</field>
+            <field>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Province:nk]</field>
+            <field>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Time Zone:nk]</field>
+            <field>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[yr:Date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{BC58B7E5-B68F-47E4-B4A6-7D04F6CA3107}' />
+    </window>
+    <window class='worksheet' name='daily new cases'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Location:nk]</field>
+            <field>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[yr:Date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{10223C30-8AA4-439B-A7FE-D87F8ACB1BA8}' />
+    </window>
+    <window class='worksheet' name='Breakdown per province'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Province:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{89A03A78-4E87-4173-B743-9D9D46379683}' />
+    </window>
+    <window class='worksheet' name='confirmed cases'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Location:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{2A7500A1-CC76-452D-B5E9-F53525988CF9}' />
+    </window>
+    <window class='worksheet' name='death '>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Location:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{F4EA191E-51C3-4E29-860E-B7C993CC409B}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard'>
+      <viewpoints>
+        <viewpoint name='Breakdown per province' />
+        <viewpoint name='Maps distribution'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='confirmed cases' />
+        <viewpoint name='daily new cases'>
+          <zoom type='entire-view' />
+          <selection-collection>
+            <node-selection select-tuples='false'>
+              <oriented-node-reference orientation='horizontal'>
+                <node-reference>
+                  <axis>[federated.1w8mjds1hdtotx1cblno00m3yzkn].[none:Date:qk]</axis>
+                </node-reference>
+                <page-reference />
+              </oriented-node-reference>
+            </node-selection>
+          </selection-collection>
+        </viewpoint>
+        <viewpoint name='death ' />
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{600B9376-8229-46DB-B093-50FD58D0AACA}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Breakdown per province' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Dashboard' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Maps distribution' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='62' name='confirmed cases' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='daily new cases' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='62' name='death ' width='184'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
